@@ -8,7 +8,7 @@ gem "rack-cors",    "3.0.0"
 gem "rack-attack",  "6.8.0"
 gem "clerk-sdk-ruby",   "5.1.3",  require: "clerk"
 gem "aws-sdk-s3",       "1.224.0"
-gem "image_processing", "2.0.2"
+gem "image_processing", "2.1.0"
 gem "ruby-vips",        "2.3.0"
 gem "kaminari",     "1.2.2"
 gem "bootsnap",     "1.24.6", require: false
